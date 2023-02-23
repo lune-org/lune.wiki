@@ -1,6 +1,6 @@
 <!-- @generated with lune-cli -->
 
-# fs
+# FS
 
 Filesystem
 
@@ -8,7 +8,7 @@ Filesystem
 
 ## Functions
 
-### `isDir`
+### isDir
 
 Checks if a given path is a directory.
 
@@ -17,7 +17,7 @@ An error will be thrown in the following situations:
 * The current process lacks permissions to read at `path`.
 * Some other I/O error occurred.
 
-### `isFile`
+### isFile
 
 Checks if a given path is a file.
 
@@ -26,7 +26,7 @@ An error will be thrown in the following situations:
 * The current process lacks permissions to read at `path`.
 * Some other I/O error occurred.
 
-### `move`
+### move
 
 Moves a file or directory to a new path.
 
@@ -40,7 +40,7 @@ An error will be thrown in the following situations:
 * The new path exists on a different mount point.
 * Some other I/O error occurred.
 
-### `readDir`
+### readDir
 
 Reads entries in a directory at `path`.
 
@@ -50,7 +50,7 @@ An error will be thrown in the following situations:
 * The current process lacks permissions to read the contents of the directory.
 * Some other I/O error occurred.
 
-### `readFile`
+### readFile
 
 Reads a file at `path`.
 
@@ -61,7 +61,7 @@ An error will be thrown in the following situations:
 * The contents of the file cannot be read as a UTF-8 string.
 * Some other I/O error occurred.
 
-### `removeDir`
+### removeDir
 
 Removes a directory and all of its contents.
 
@@ -71,7 +71,7 @@ An error will be thrown in the following situations:
 * The current process lacks permissions to remove the directory.
 * Some other I/O error occurred.
 
-### `removeFile`
+### removeFile
 
 Removes a file.
 
@@ -81,7 +81,7 @@ An error will be thrown in the following situations:
 * The current process lacks permissions to remove the file.
 * Some other I/O error occurred.
 
-### `writeDir`
+### writeDir
 
 Creates a directory and its parent directories if they are missing.
 
@@ -91,7 +91,7 @@ An error will be thrown in the following situations:
 * The current process lacks permissions to create the directory or its missing parents.
 * Some other I/O error occurred.
 
-### `writeFile`
+### writeFile
 
 Writes to a file at `path`.
 

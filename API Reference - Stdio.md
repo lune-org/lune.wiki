@@ -1,6 +1,6 @@
 <!-- @generated with lune-cli -->
 
-# stdio
+# Stdio
 
 Standard input / output & utility functions
 
@@ -8,7 +8,7 @@ Standard input / output & utility functions
 
 ## Functions
 
-### `color`
+### color
 
 Return an ANSI string that can be used to modify the persistent output color.
 
@@ -23,15 +23,15 @@ stdio.write(stdio.color("reset"))
 print("This text will be normal")
 ```
 
-### `ewrite`
+### ewrite
 
 Writes a string directly to stderr, without any newline.
 
-### `format`
+### format
 
 Formats arguments into a human-readable string with syntax highlighting for tables.
 
-### `prompt`
+### prompt
 
 Prompts for user input using the wanted kind of prompt:
 
@@ -41,7 +41,7 @@ Prompts for user input using the wanted kind of prompt:
 * `"multiselect"` - Prompts the user to select *one or more* values from a list
 * `nil` - Equivalent to `"text"` with no extra arguments
 
-### `style`
+### style
 
 Return an ANSI string that can be used to modify the persistent output style.
 
@@ -56,6 +56,6 @@ stdio.write(stdio.style("reset"))
 print("This text will be normal")
 ```
 
-### `write`
+### write
 
 Writes a string directly to stdout, without any newline.

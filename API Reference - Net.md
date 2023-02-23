@@ -1,6 +1,6 @@
 <!-- @generated with lune-cli -->
 
-# net
+# Net
 
 Networking
 
@@ -8,28 +8,28 @@ Networking
 
 ## Functions
 
-### `jsonDecode`
+### jsonDecode
 
 Decodes the given JSON string into a lua value.
 
-### `jsonEncode`
+### jsonEncode
 
 Encodes the given value as JSON.
 
-### `request`
+### request
 
 Sends an HTTP request using the given url and / or parameters, and returns a dictionary that describes the response received.
 
 Only throws an error if a miscellaneous network or I/O error occurs, never for unsuccessful status codes.
 
-### `serve`
+### serve
 
 Creates an HTTP server that listens on the given `port`.
 
 This will ***not*** block and will keep listening for requests on the given `port`
 until the `stop` function on the returned `NetServeHandle` has been called.
 
-### `socket`
+### socket
 
 Connects to a web socket at the given URL.
 
