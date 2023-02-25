@@ -8,6 +8,22 @@ Networking
 
 ## Functions
 
+### decode
+
+***WARNING:** Unstable API*
+
+*This API is unstable and may change or be removed in the next major version of Lune.*
+
+Decodes the given string using the given format into a lua value.
+
+### encode
+
+***WARNING:** Unstable API*
+
+*This API is unstable and may change or be removed in the next major version of Lune.*
+
+Encodes the given value using the given format.
+
 ### jsonDecode
 
 Decodes the given JSON string into a lua value.
