@@ -29,4 +29,7 @@ will resume, letting the spawned task run in the background.
 
 ### wait
 
-Waits for the given duration, with a minimum wait time of 10 milliseconds.
+Waits for *at least* the given amount of time.
+
+The minimum wait time possible when using `task.wait` is limited by the underlying OS sleep implementation.
+For most systems this means `task.wait` is accurate down to about 5 milliseconds or less.
