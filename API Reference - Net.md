@@ -35,3 +35,11 @@ Connects to a web socket at the given URL.
 
 Throws an error if the server at the given URL does not support
 web sockets, or if a miscellaneous network or I/O error occurs.
+
+### urlDecode
+
+Decodes the given string using URL decoding.
+
+### urlEncode
+
+Encodes the given string using URL encoding.
